@@ -1,0 +1,49 @@
+{
+  "name": "toolbox-mcp",
+  "version": "0.2.0",
+  "description": "One MCP server that starts and stops your other MCP servers on demand, with a live control panel, agent-driven setup that humans approve, and an optional administrator gate for Windows.",
+  "type": "module",
+  "bin": {
+    "toolbox-mcp": "toolbox.mjs"
+  },
+  "scripts": {
+    "start": "node toolbox.mjs",
+    "panel": "node ui/server.mjs --open",
+    "test": "node scripts/test.mjs",
+    "hashes": "node scripts/hashes.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "toolbox.mjs",
+    "src",
+    "ui/server.mjs",
+    "ui/public",
+    "windows",
+    "docs",
+    "README.md",
+    "README.pt-BR.md",
+    "SECURITY.md",
+    "CHANGELOG.md",
+    "toolbox.example.json",
+    "LICENSE",
+    "scripts/hashes.mjs"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "claude",
+    "codex",
+    "agents",
+    "windows"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CarlosVFAlves/toolbox-mcp.git"
+  }
+}

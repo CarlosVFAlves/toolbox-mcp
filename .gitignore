@@ -1,0 +1,10 @@
+node_modules/
+# local test output and personal data must never be committed
+*.jsonl
+*.err
+*.log
+.env
+.env.*
+toolbox.json
+.toolbox/
+backup-*/

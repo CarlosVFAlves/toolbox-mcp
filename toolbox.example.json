@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "language": null,
+  "agentConfig": { "mode": "propose" },
+  "admin": { "enabled": false },
+  "profiles": {},
+  "servers": {}
+}

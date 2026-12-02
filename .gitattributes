@@ -1,0 +1,6 @@
+# LF everywhere, so hashes and tests behave the same on every system...
+* text=auto eol=lf
+# ...except the Windows scripts, which are kept byte for byte (UTF-8 BOM on purpose: Windows PowerShell 5.1 needs it for non-ASCII text).
+*.ps1 -text
+*.vbs -text
+*.jpg binary
